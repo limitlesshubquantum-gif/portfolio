@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Siddharth Debnath, founder and builder</title>
+<meta name="claude:search" content="Portfolio of Siddharth Debnath with sections about him, his projects, an achievements wall with image uploads, and collaboration. Editorial layout with cobalt and marigold accents.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Playfair+Display:ital,wght@1,800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>tailwind.config={theme:{extend:{colors:{paper:'var(--paper)',ink:'var(--ink)',cobalt:'var(--cobalt)',rule:'var(--rule)'},fontFamily:{sans:['"Plus Jakarta Sans"','system-ui','sans-serif'],serif:['"Playfair Display"','Georgia','serif']}}}}</script>
+<style>
+:root{--paper:#f3f5f9;--ink:#121633;--cobalt:#2436d9;--rule:#c5cce0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#10142b;--ink:#eef0fa;--cobalt:#98a5ff;--rule:#333a63;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#10142b;--ink:#eef0fa;--cobalt:#98a5ff;--rule:#333a63;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{font-weight:600}
+#timeline h2{font-size:1.75rem!important}
+#tickets{font-size:.875rem;line-height:1.5}
+#tickets>*+*{margin-top:1.25rem}
+.ticket{border-left:3px solid var(--cobalt);padding-left:.875rem;column-gap:1rem}
+@media (min-width:768px){.ticket{grid-template-columns:8rem 1fr!important}}
+.stub p{font-size:.8rem!important;margin:0!important}
+.stub+div{padding:0!important}
+.stub+div h3{font-size:1.05rem!important}
+.stub+div h3+p{font-size:.9rem!important}
+.stub+div p,.stub+div ul{margin-top:.25rem!important}
+.stub+div ul{row-gap:.25rem!important;list-style:disc;padding-left:1rem}
+.stub+div li{border:0!important;padding:0!important}
+body>div{max-width:none}
+main{overflow-wrap:anywhere}
+header,#list li{text-align:left!important}
+header nav{justify-content:flex-start!important}
+#headline{font-size:clamp(2.75rem,6vw,7.5rem)!important}
+#top>section{padding-top:3.5rem;padding-bottom:3.5rem}
+main p,main form,main ul{max-width:none!important}
+#about>h2,#aboutText{grid-column:1/-1}
+@media (min-width:1024px){#list{grid-template-columns:repeat(3,minmax(0,1fr))}#list>li:only-child{grid-column:1/-1}}
+body:not(.admin) :is(#editor,#inbox,#form,.owner-only){display:none!important}
+body:not(.admin) #shelf{grid-column:1/-1}
+h1,h2,h3{font-weight:800!important;letter-spacing:-.03em}
+h2{font-size:clamp(2.5rem,6vw,4.5rem)!important;line-height:1.05}
+nav a,label{font-weight:800}
+#reach{--rule:#8d96c7;background:#121633;color:#fff;border-top:12px solid;border-image:repeating-linear-gradient(135deg,#f2b705 0 22px,#121633 22px 34px,#98a5ff 34px 56px,#121633 56px 68px) 12}
+#reach em{color:#f2b705}
+#reach .blank{display:inline-block;width:min(100%,17rem);border:0;border-bottom:4px solid #f2b705;padding:0 .25rem;font-weight:800;color:#f2b705}
+#reach textarea{border:0;padding:0;line-height:2.6rem;background:repeating-linear-gradient(transparent 0 calc(2.6rem - 2px),var(--rule) calc(2.6rem - 2px) 2.6rem);background-attachment:local}
+em{font-family:'Playfair Display',Georgia,serif;font-weight:800;color:var(--cobalt)}
+mark{background:linear-gradient(transparent 62%,#f2b705 62%,#f2b705 90%,transparent 90%);color:inherit}
+:focus-visible{outline:3px solid #f2b705;outline-offset:3px}
+input,textarea{background:transparent;border:1px solid var(--rule);padding:.7rem .8rem;width:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="bg-paper text-ink font-sans leading-relaxed">
+<div class="max-w-6xl mx-auto px-5 md:px-10">
+
+<header class="pt-8 pb-5 border-b-4 border-ink text-center">
+  <div class="flex items-center gap-4">
+  <div>
+  <p class="text-2xl md:text-3xl"><em>My Portfolio</em></p>
+  <a href="#top" class="block font-extrabold tracking-tighter leading-none mt-2" style="font-size:clamp(2.75rem,9vw,7rem)">Siddharth Debnath</a>
+  </div>
+  </div>
+  <nav class="flex flex-wrap justify-center gap-6 mt-6 text-base font-extrabold"><a href="#about">About</a><a href="#work">Work</a><a href="#timeline">Timeline</a><a href="#achievements">Achievements</a><a href="#collab">Collaborate</a><a href="#reach">Contact</a></nav>
+</header>
+
+<main id="top">
+<section class="py-16 md:py-28 border-b border-rule">
+  <h1 id="headline" class="font-extrabold tracking-tight text-5xl sm:text-7xl md:text-8xl leading-[1.02]">I start things, then I <em><mark>build</mark></em> them.</h1>
+  <div class="mt-8 flex flex-wrap items-center gap-6">
+    <p id="intro" class="text-lg">I’m Siddharth. I work on the tech side, I’ve founded multiple early-stage startups, and I’m open to collaborating.</p>
+    <a href="#collab" class="inline-block bg-ink text-paper font-bold px-6 py-3">Work with me</a>
+  </div>
+</section>
+
+<section id="editor" hidden class="py-12 border-b border-rule">
+  <h2 class="text-3xl font-extrabold">Edit your <em>portfolio</em></h2>
+  <form id="edit" class="mt-6 space-y-4 max-w-2xl">
+    <label class="block">Headline (wrap a word in *stars* to accent it)<input name="headline" maxlength="120"></label>
+    <label class="block">Intro<textarea name="intro" rows="3"></textarea></label>
+    <label class="block">About<textarea name="about" rows="6"></textarea></label>
+    <label class="block">Projects section heading (*stars* add the accent)<input name="worktitle" maxlength="80"></label>
+    <label class="block">Projects and startups, one per line: Name | Description | Status<textarea name="projects" rows="5"></textarea></label>
+    <label class="block">Email<input name="email" type="email"></label>
+    <label class="block">LinkedIn link<input name="linkedin" type="text" placeholder="linkedin.com/in/your-name"></label>
+    <label class="block">GitHub link<input name="github" type="text" placeholder="github.com/your-name"></label>
+    <label class="block">Other links, one per line (a link, or Name | link)<textarea name="links" rows="3"></textarea></label>
+    <button class="bg-cobalt text-paper font-bold px-6 py-3">Save changes</button>
+    <p id="saved" role="status"></p>
+  </form>
+</section>
+<section id="inbox" hidden class="py-12 border-b border-rule">
+  <h2 class="text-3xl font-extrabold">Messages <em>for you</em></h2>
+  <ul id="messages" class="mt-6 space-y-6 max-w-2xl"></ul>
+</section>
+<section id="about" class="block py-12 border-b border-rule">
+  <h2 class="mb-6">About me: a founder who <em>likes</em> the details</h2>
+  <div id="aboutText" class="text-lg whitespace-pre-line">
+    <p>Technology is where my curiosity goes. Founding early-stage startups has meant working where ideas are still rough and the next step isn’t obvious.</p>
+    <p>I like meeting people who want to make something, whether they bring code, design, research or a problem worth solving.</p>
+  </div>
+</section>
+
+<section id="work" class="py-16 border-b border-rule">
+  <h2 id="workTitle" class="text-4xl font-extrabold mb-8">Things I’m <em>making</em></h2>
+  <button type="button" class="owner-only mb-6 bg-cobalt text-paper font-bold px-5 py-2" onclick="const f=document.getElementById('edit').elements.projects;f.scrollIntoView({block:'center'});f.focus()">Edit this section</button>
+  <div id="projects"></div>
+</section>
+
+<section id="timeline" class="py-12 border-b border-rule">
+  <h2>Learning beyond <em>the classroom.</em></h2>
+  <form id="tform" class="owner-only mt-6 grid md:grid-cols-3 gap-3">
+    <label>Role or activity<input name="title" required></label>
+    <label>Organisation<input name="org" required></label>
+    <label>Type<input name="type" placeholder="Internship"></label>
+    <label>Start (YYYY-MM)<input name="start" type="month" pattern="\d{4}-\d{2}" required></label>
+    <label>End (empty means present)<input name="end" type="month" pattern="\d{4}-\d{2}"></label>
+    <label class="md:col-span-3">Summary<textarea name="summary" rows="3"></textarea></label>
+    <label class="md:col-span-3">Highlights, one per line<textarea name="points" rows="4"></textarea></label>
+    <button class="bg-cobalt text-paper font-bold px-6 py-3">Save entry</button>
+    <p id="tmsg" role="status" class="md:col-span-2"></p>
+  </form>
+  <ol id="tickets" class="mt-8 space-y-6"><li>No entries to show yet.</li></ol>
+</section>
+<section id="achievements" class="py-16 border-b border-rule">
+  <h2 class="text-4xl font-extrabold">Achievements <em>shelf</em></h2>
+  <p class="mt-3 max-w-xl">Certificates, awards and milestones.</p>
+  <div class="grid md:grid-cols-12 gap-10 mt-8">
+    <form id="form" hidden class="md:col-span-4 space-y-3">
+      <label class="block">Title<input id="title" required maxlength="90"></label>
+      <label class="block">Year<input id="year" inputmode="numeric" maxlength="4"></label>
+      <label class="block">Image (optional)<input id="file" type="file" accept="image/*"></label>
+      <button class="bg-cobalt text-paper font-bold px-6 py-3">Add achievement</button>
+      <p id="msg" role="status" class="text-sm"></p>
+    </form>
+    <div id="shelf" class="md:col-span-12"><ul id="list" class="grid sm:grid-cols-2 gap-6"></ul></div>
+  </div>
+</section>
+
+<section id="collab" class="py-20">
+  <h2 class="text-5xl md:text-7xl font-extrabold tracking-tight">Let’s build <em>together.</em></h2>
+  <p class="mt-6 max-w-xl text-lg">Have a startup idea, a project that needs a partner, or a tech problem to talk through? I’d like to hear it.</p>
+  </section>
+
+<section id="reach" class="my-16 px-5 py-12 md:p-16">
+  <h2>Write me a <em>letter.</em></h2>
+  <form id="send" class="mt-10 text-2xl md:text-3xl font-extrabold leading-loose">
+    <p>Dear Siddharth,</p>
+    <p>My name is <input class="blank" name="name" required maxlength="80" autocomplete="name" aria-label="Your name" placeholder="your name"> and you can write back to me at <input class="blank" name="email" type="email" required maxlength="120" autocomplete="email" aria-label="Your email" placeholder="your email">.</p>
+    <textarea class="mt-6 text-xl" name="message" rows="5" required maxlength="2000" aria-label="Your message" placeholder="Here’s what I’d like to build or talk about…"></textarea>
+    <button class="mt-6 px-8 py-4 text-lg font-extrabold" style="background:#f2b705;color:#121633">Send message</button>
+    <p id="sent" role="status" class="text-lg"></p>
+  </form>
+  <ul id="thread" class="mt-8 space-y-4"></ul>
+  <div class="mt-12 pt-8 border-t-4 border-dashed border-rule">
+    <p>P.S. Email works too.</p>
+    <p class="mt-2 text-xl md:text-3xl font-extrabold break-all"><a id="mail" class="underline underline-offset-4" href="mailto:siddharthdebnath2011@gmail.com">siddharthdebnath2011@gmail.com</a></p>
+    <button type="button" class="mt-5 border-2 border-white font-bold px-6 py-3" onclick="const b=this;Promise.resolve().then(()=>navigator.clipboard.writeText(document.getElementById('mail').textContent)).then(()=>b.textContent='Email copied').catch(()=>b.textContent='Select the address to copy it')">Copy email</button>
+    <h3 class="mt-10 text-2xl md:text-3xl">Find me <em>online</em></h3>
+    <div id="contact" class="mt-4 flex flex-wrap gap-6"></div>
+  </div>
+</section>
+</main>
+<footer class="py-6 border-t-2 border-ink text-sm">© 2026 Siddharth Debnath</footer>
+<button id="news" type="button" hidden class="fixed left-4 bg-ink text-paper font-extrabold px-5 py-3 shadow-lg z-20" style="bottom:calc(1rem + env(safe-area-inset-bottom,0px))"></button>
+<button id="mode" type="button" hidden class="fixed right-4 bg-cobalt text-paper font-extrabold px-5 py-3 shadow-lg z-20" style="bottom:calc(1rem + env(safe-area-inset-bottom,0px))" onclick="const on=document.body.classList.toggle('admin');this.textContent=on?'View as visitor':'Open admin panel';if(on)document.getElementById('editor').scrollIntoView()">Open admin panel</button>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const n = document.createElement(tag); n.className = cls; if (text !== undefined) n.textContent = text; return n; };
+// Built-in text, shown until the owner saves changes
+let content = {
+  worktitle: 'Things I’m *making*',
+  headline: 'I start things, then I *build* them.',
+  intro: $('intro').textContent,
+  about: [...$('aboutText').children].map(p => p.textContent).join('\n\n'),
+  projects: 'VisionFlow AI | A personal text-to-video web app, planned with Next.js, TypeScript and Tailwind CSS. | In the works',
+  email: 'siddharthdebnath2011@gmail.com', linkedin: '', github: '', links: ''
+};
+let items = [], owner = false, db = null, assets = null;
+const base = { ...content };
+// an emptied field falls back to the built-in text, so no section goes blank
+const filledText = k => String(content[k] ?? '').trim() || base[k];
+
+function show() {
+  $('headline').replaceChildren(...filledText('headline').split('*').map((t, i) => i % 2 ? el('em', '', t) : document.createTextNode(t)));
+  $('workTitle').replaceChildren(...filledText('worktitle').split('*').map((t, i) => i % 2 ? el('em', '', t) : document.createTextNode(t)));
+  $('intro').textContent = filledText('intro');
+  $('aboutText').textContent = filledText('about');
+  const none = !String(content.projects).trim();
+  $('projects').replaceChildren(...String(content.projects).split('\n').filter(l => l.trim()).map(line => {
+    const [name, desc = '', status = ''] = line.split('|').map(s => s.trim());
+    const a = el('article', 'grid md:grid-cols-12 gap-3 py-8 border-t-2 border-ink break-words');
+    a.append(el('h3', 'md:col-span-5 text-3xl font-bold', name), el('p', 'md:col-span-5', desc), el('p', 'md:col-span-2 md:text-right font-serif italic text-cobalt', status));
+    return a;
+  }));
+  if (none) $('projects').textContent = 'No projects listed yet.';
+  const mail = content.email || 'siddharthdebnath2011@gmail.com';
+  $('mail').textContent = mail; $('mail').href = 'mailto:' + mail;
+  const links = [];
+  const others = String(content.links || '').split('\n').map(l => l.split('|').map(s => s.trim()).filter(Boolean)).filter(p => p.length).map(p => {
+    if (p.length > 1) return p;
+    // a bare link gets its name from the site
+    const site = p[0].replace(/^(https?:)?\/\//i, '').replace(/^www\./i, '').split(/[./]/)[0];
+    return [site.charAt(0).toUpperCase() + site.slice(1), p[0]];
+  });
+  for (const [label, raw] of [['LinkedIn', content.linkedin], ['GitHub', content.github], ...others]) {
+    let v = String(raw || '').trim();
+    if (!v) continue;
+    v = 'https://' + v.replace(/^(https?:)?\/\//i, '');
+    const a = el('a', 'underline underline-offset-4', label);
+    a.href = v;
+    a.target = '_blank'; a.rel = 'noopener';
+    links.push(a);
+  }
+  $('contact').replaceChildren(...(links.length ? links : ['No links added yet.']));
+}
+
+function shelf() {
+  if (db) note('achievements', items.map(i => i.at), 'achievements');
+  $('list').replaceChildren();
+  if (!items.length) $('list').append(el('li', 'sm:col-span-2 border border-dashed border-rule p-10 text-center', 'No achievements added yet.'));
+  items.forEach(item => {
+    const li = el('li', 'border-t-2 border-ink pt-3');
+    if (item.img) { const i = el('img', 'block w-full h-auto mb-3 object-contain cursor-pointer'); i.src = item.img; i.alt = item.title;
+      // whole picture at its own shape; tap to switch between fitted and full size
+      i.style.maxHeight = '32rem'; i.title = 'Tap to enlarge';
+      i.onclick = () => { i.style.maxHeight = i.style.maxHeight ? '' : '32rem'; };
+      i.onerror = () => i.replaceWith(el('p', 'mb-3 text-sm', 'This picture can’t be displayed. Try uploading it as JPG or PNG.'));
+      li.append(i); }
+    li.append(el('h3', 'font-bold text-lg break-words', item.title), el('p', 'font-serif italic text-cobalt', item.year));
+    if (owner) {
+      const b = el('button', 'owner-only text-sm underline', 'Remove');
+      b.onclick = async () => {
+        if (b.textContent === 'Remove') { b.textContent = 'Click again to remove'; return; }
+        try { await db.doc('achievements/' + item.key).delete(); if (item.img && assets) await assets.delete(item.img); }
+        catch (e) { $('msg').textContent = 'Couldn’t remove it. Try again.'; }
+      };
+      li.append(b);
+    }
+    $('list').append(li);
+  });
+}
+
+let filled = false;
+function unlock() {
+  if (!owner || !db) return;
+  $('mode').hidden = false;
+  $('form').hidden = false;
+  $('shelf').className = 'md:col-span-8';
+  shelf();
+}
+
+function inbox(rows) {
+  note('messages', rows.map(m => m.at), 'inbox');
+  $('messages').replaceChildren(...(rows.length ? rows.map(m => {
+    const li = el('li', 'border-t-2 border-ink pt-3 break-words');
+    const reply = el('a', 'underline', String(m.email));
+    reply.href = 'mailto:' + encodeURIComponent(m.email).replace('%40', '@');
+    const del = el('button', 'text-sm underline', 'Delete');
+    del.onclick = async () => {
+      if (del.textContent === 'Delete') { del.textContent = 'Click again to delete'; return; }
+      try {
+        const rest = rows.filter(r => r.key === m.key && r !== m).map(({ key, ...r }) => r);
+        const ref = db.doc('messages/' + m.key);
+        await (rest.length ? ref.set({ list: rest }) : ref.delete());
+      } catch (e) { del.textContent = 'Couldn’t delete. Try again'; }
+    };
+    li.append(el('h3', 'font-bold', String(m.name)), reply, el('p', 'text-sm', new Date(m.at).toLocaleString()), el('p', 'my-2 whitespace-pre-wrap', String(m.message)), del);
+    del.before(replyBox(m));
+    return li;
+  }) : [el('li', '', 'No messages yet.')]));
+}
+
+$('send').onsubmit = async e => {
+  e.preventDefault();
+  const form = e.target, button = form.querySelector('button');
+  const fail = 'The form couldn’t send your message. Please use the email address below.';
+  if (!db) { $('sent').textContent = fail; return; }
+  button.disabled = true; $('sent').textContent = 'Sending…';
+  try {
+    const entry = { ...Object.fromEntries(new FormData(form)), at: Date.now() };
+    const user = await claude.use('user');
+    const ref = db.doc('messages/' + await user.id());
+    const snap = await ref.get();
+    const list = snap.exists ? snap.data().list : [];
+    await ref.set({ list: [...list, entry].slice(-10) });
+    form.reset(); $('sent').textContent = 'Message sent. Thank you.';
+  } catch (err) { $('sent').textContent = fail; }
+  button.disabled = false;
+};
+
+const month = v => v ? new Date(v + '-01T00:00').toLocaleDateString('en-GB', { month: 'short', year: 'numeric' }) : 'Present';
+let editing = null, entries = [];
+function tickets(rows) {
+  entries = rows;
+  note('timeline', rows.map(t => t.at || 0), 'timeline');
+  $('tickets').replaceChildren(...(rows.length ? rows.map(t => {
+    const li = el('li', 'ticket grid md:grid-cols-[13rem_1fr]');
+    const stub = el('div', 'stub p-5');
+    stub.append(el('p', 'text-3xl font-extrabold', month(t.start)), el('p', '', 'to ' + month(t.end)), el('p', 'mt-3 font-serif italic text-xl', t.type || ''));
+    const body = el('div', 'p-5 md:p-7');
+    const points = el('ul', 'mt-4 grid lg:grid-cols-2 gap-x-8 gap-y-3');
+    points.append(...String(t.points || '').split('\n').filter(p => p.trim()).map(p => el('li', 'border-l-4 border-cobalt pl-3', p.trim())));
+    body.append(el('h3', 'text-2xl md:text-3xl', t.title), el('p', 'text-xl text-cobalt', '@ ' + t.org), el('p', 'mt-3', t.summary || ''), points);
+    if (owner) {
+      const edit = el('button', 'owner-only mt-4 mr-5 text-sm underline', 'Edit');
+      edit.type = 'button';
+      edit.onclick = () => {
+        editing = t.key;
+        for (const n of ['title', 'org', 'type', 'start', 'end', 'summary', 'points']) $('tform').elements[n].value = t[n] || '';
+        $('tform').scrollIntoView();
+      };
+      const del = el('button', 'owner-only mt-4 text-sm underline', 'Remove');
+      del.onclick = async () => {
+        if (del.textContent === 'Remove') { del.textContent = 'Click again to remove'; return; }
+        try { await db.doc('timeline/' + t.key).delete(); } catch (e) { del.textContent = 'Couldn’t remove. Try again'; }
+      };
+      body.append(edit, del);
+    }
+    li.append(stub, body);
+    return li;
+  }) : [el('li', '', 'No entries to show yet.')]));
+}
+
+$('tform').onsubmit = async e => {
+  e.preventDefault();
+  const form = e.target;
+  try {
+    await db.doc('timeline/' + (editing || 't' + Date.now())).set({ ...Object.fromEntries(new FormData(form)), at: Date.now() });
+    editing = null; form.reset(); $('tmsg').textContent = 'Entry saved.';
+  } catch (err) { $('tmsg').textContent = 'Couldn’t save (' + (err.code || err.message) + ').'; }
+};
+
+// "New since your last visit" alert, remembered in this browser
+let seen = 0;
+try { seen = +localStorage.getItem('seen') || 0; if (!seen) { seen = Date.now(); localStorage.setItem('seen', seen); } } catch (e) { seen = Date.now(); }
+const fresh = {};
+function note(key, times, target) {
+  const count = owner && key !== 'messages' ? 0 : times.filter(t => t > seen).length;
+  fresh[key] = { count, target };
+  const total = Object.values(fresh).reduce((n, f) => n + f.count, 0);
+  $('news').hidden = !total;
+  $('news').textContent = total + (total === 1 ? ' new update' : ' new updates');
+}
+$('news').onclick = () => {
+  const [key, f] = Object.entries(fresh).find(([, f]) => f.count);
+  if (key === 'messages' && !document.body.classList.contains('admin')) $('mode').click();
+  $(f.target).scrollIntoView();
+  seen = Date.now();
+  try { localStorage.setItem('seen', seen); } catch (e) {}
+  for (const k in fresh) fresh[k].count = 0;
+  $('news').hidden = true;
+};
+
+const drafts = new Map();
+function replyBox(m) {
+  const box = el('div', 'my-3'), id = m.key + m.at;
+  const text = el('textarea', ''), send = el('button', 'bg-cobalt text-paper font-bold px-4 py-2 mr-4', m.reply ? 'Update reply' : 'Send reply');
+  text.rows = 2; text.maxLength = 2000; text.setAttribute('aria-label', 'Your reply');
+  text.value = drafts.get(id) ?? m.reply ?? '';
+  text.oninput = () => drafts.set(id, text.value);
+  send.onclick = async () => {
+    if (!text.value.trim()) return;
+    try {
+      const ref = db.doc('messages/' + m.key);
+      const list = (await ref.get()).data().list.map(r => r.at === m.at ? { ...r, reply: text.value.trim(), repliedAt: Date.now() } : r);
+      drafts.delete(id);
+      await ref.set({ list });
+    } catch (e) { send.textContent = 'Couldn’t send. Try again'; }
+  };
+  box.append(text, send);
+  return box;
+}
+
+function thread(list) {
+  $('thread').replaceChildren(...(list.length ? [el('li', 'text-2xl font-extrabold', 'Your messages and replies')] : []), ...list.map(m => {
+    const li = el('li', 'border-l-4 border-rule pl-3 break-words');
+    li.append(el('p', '', 'You: ' + m.message), el('p', 'mt-1', m.reply ? 'Siddharth: ' + m.reply : 'No reply yet.'));
+    return li;
+  }));
+  note('replies', list.map(m => m.repliedAt || 0), 'thread');
+}
+
+async function start() {
+  show(); shelf();
+  if (!window.claude) return;
+  db = await claude.use('db');
+  if (!db) return;
+  const user = await claude.use('user');
+  owner = (await user?.isOwner()) ?? false;
+  assets = owner ? await claude.use('assets') : null;
+  db.doc('site/content').onSnapshot(snap => {
+    if (snap.exists) content = { ...content, ...snap.data() };
+    note('profile', [content.at || 0], 'about');
+    show();
+    // fill the editor once, so typing is never overwritten
+    if (owner && !filled) {
+      for (const k in content) if ($('edit').elements[k]) $('edit').elements[k].value = content[k];
+      filled = true; $('editor').hidden = false;
+    }
+  }, () => {});
+  db.collection('timeline').onSnapshot(q => tickets(q.docs.map(d => ({ ...d.data(), key: d.id })).sort((a, b) => String(a.start).localeCompare(String(b.start)))), () => {});
+  db.collection('achievements').onSnapshot(q => {
+    items = q.docs.map(d => ({ ...d.data(), key: d.id })).sort((a, b) => b.at - a.at);
+    shelf();
+  }, () => {});
+  if (user) {
+    try { db.doc('messages/' + await user.id()).onSnapshot(s => thread(s.exists ? s.data().list : []), () => {}); } catch (e) {}
+  }
+  if (owner) {
+    $('inbox').hidden = false;
+    db.collection('messages').onSnapshot(q => inbox(q.docs.flatMap(d => (d.data().list || []).map(m => ({ ...m, key: d.id }))).sort((a, b) => b.at - a.at)),
+      () => $('messages').replaceChildren(el('li', '', 'Messages couldn’t load. Reload the page.')));
+  }
+  unlock();
+}
+
+$('edit').onsubmit = async e => {
+  e.preventDefault();
+  const data = { ...Object.fromEntries(new FormData(e.target)), at: Date.now() };
+  try { await db.doc('site/content').set(data); $('saved').textContent = 'Changes saved.'; }
+  catch (err) { $('saved').textContent = 'Couldn’t save (' + (err.code || err.message) + '). Your changes are not stored yet.'; }
+};
+
+$('form').onsubmit = async e => {
+  e.preventDefault();
+  const title = $('title').value.trim(), file = $('file').files[0];
+  if (!title) return;
+  $('msg').textContent = 'Adding…';
+  try {
+    let img = '';
+    if (file) img = (await assets.upload(file)).id;
+    const at = Date.now();
+    await db.doc('achievements/a' + at).set({ title, year: $('year').value.trim(), img, at });
+    e.target.reset(); $('msg').textContent = 'Achievement added.';
+  } catch (err) { $('msg').textContent = 'Couldn’t add it. Check the image and try again.'; }
+};
+// one save at a time, and no second copy of the same entry
+const norm = v => String(v || '').trim().toLowerCase();
+const repeats = {
+  form: () => items.some(i => norm(i.title) === norm($('title').value) && norm(i.year) === norm($('year').value)),
+  tform: () => entries.some(t => t.key !== editing && ['title', 'org', 'start'].every(n => norm(t[n]) === norm($('tform').elements[n].value)))
+};
+for (const [id, msg] of [['form', 'msg'], ['tform', 'tmsg']]) {
+  const f = $(id), run = f.onsubmit;
+  f.onsubmit = async e => {
+    e.preventDefault();
+    const b = f.querySelector('button');
+    if (b.disabled) return;
+    if (repeats[id]()) { $(msg).textContent = 'That entry is already there.'; return; }
+    const label = b.textContent;
+    b.disabled = true; b.textContent = 'Saving…';
+    try { await run(e); } finally { b.disabled = false; b.textContent = label; }
+  };
+}
+start();
+// Static hosting: there is no database here, so the content is written into the file
+if (!window.claude) {
+  content = { ...content, ...{"headline": "Building Ideas. Creating Impact.", "worktitle": "Things I’m currently working on", "projects": "Logistics drone delivery concept , Hardware parts such as Arduino, ESP-32 , Servo's etc.", "linkedin": "www.linkedin.com/in/siddharth-debnath-945612433", "github": "https://limitlesshubquantum-gif.github.io/Skyvanta-drone-venture/", "links": "https://www.instagram.com/sydexfounders_official?avpt=aGUxajZ2c3ZtZmQ2"} };
+  items = [{"title": "Received my first feedback", "year": "2026", "at": 0, "key": "c", "img": "achievement-1.webp"}, {"title": "Created an complete drone circuit", "year": "2026", "at": 0, "key": "b", "img": "achievement-2.webp"}, {"title": "Developed an autonomous system for cars", "year": "2025", "at": 0, "key": "a", "img": "achievement-3.webp"}];
+  show(); shelf();
+  tickets([{"start": "2026-01", "end": "", "type": "Self-Employed", "title": "CEO and Founder", "org": "Skyvanta Technologies", "summary": "Currently serving as CEO and Founder of Skyvanta Technologies, a technology startup focused on developing innovative drone-based logistics solutions. Leading the vision, planning, and development of drone technology aimed at improving the transportation and delivery of goods. Involved in product development, technical research, system design, and building a team passionate about aerospace, electronics, and innovation.", "points": "Founded and leading Skyvanta Technologies, focused on drone-based logistics innovation.\nInitiating the development of a logistics drone platform for goods transportation.\nResearching hexacopter architecture, propulsion systems, and payload requirements.\nWorking on conceptual electronics, power distribution, and flight-control architecture.\nExploring Pixhawk-based flight control systems and ArduPilot integration.\nDeveloping embedded systems and ESP32-based monitoring concepts.\nBuilding a team of aspiring engineers interested in drones, electronics, and aerospace technology.", "at": 0}, {"start": "2026-03", "end": "", "type": "Self-Employed", "title": "Founder", "org": "Coolsure", "summary": "Founded Coolsure, an independent business focused on providing air conditioning servicing and maintenance solutions. Managing business operations, customer relationships, service coordination, and business development with a focus on delivering reliable and convenient AC servicing experiences.", "points": "Founded and initiated an independent AC servicing business.\nFocused on air conditioning servicing and maintenance.\nManaging customer enquiries and service coordination.\nWorking on building customer trust and developing the business.\nOverseeing business operations and growth.", "at": 0}, {"start": "2026-08", "end": "", "type": "Self-Employed", "title": "Founder", "org": "SYDEX Startup Organisation", "summary": "Engaging with the startup ecosystem and founder community.\nConnecting with fellow entrepreneurs, startup founders, and aspiring innovators to exchange ideas, explore collaborations, and learn from shared experiences.\nParticipating in discussions around entrepreneurship, innovation, and startup development.", "points": "Actively engaging with startup communities and founder networks.\nConnecting with entrepreneurs, founders, and aspiring innovators.\nExploring potential collaborations and business opportunities.\nParticipating in discussions on entrepreneurship and innovation.\nBuilding professional relationships within the startup ecosystem.", "at": 0}]);
+  $('send').onsubmit = e => {
+    e.preventDefault();
+    const d = new FormData(e.target);
+    location.href = 'mailto:' + content.email + '?subject=' + encodeURIComponent('Portfolio message from ' + d.get('name')) + '&body=' + encodeURIComponent(d.get('message') + '\n\nReply to: ' + d.get('email'));
+    $('sent').textContent = 'Your email app should open with the message ready to send.';
+  };
+}
+</script>
+</body>
+</html>
